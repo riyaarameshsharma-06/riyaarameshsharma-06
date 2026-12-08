@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I’m Riya Sharma
 
-<!--
-**riyaarameshsharma-06/riyaarameshsharma-06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a fintech product manager with 5+ years in banking across India and the UAE. My work spans credit cards, payments, digital onboarding, and customer growth.
 
-Here are some ideas to get you started:
+## Selected work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Credit card growth:** Led a rewards campaign from design through launch, then worked with the call centre to improve how new cardholders learned about the rewards and made their first purchase.
+- **Digital lending:** Defined eKYC and eligibility requirements for a paperless lending journey and helped test it before launch.
+- **Merchant payments:** Supported POS and QR acceptance at Unity Small Finance Bank and helped streamline onboarding for small businesses.
+
+I’m currently exploring how AI can improve customer onboarding and product growth.
+
+[View my portfolio](https://riya-sharma-portfolio.sparklingblueberry64.chatgpt.site/)
