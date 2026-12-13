@@ -8,6 +8,29 @@ I'm a Product Manager with 5+ years of experience in banking across India and th
 
 I enjoy solving real customer problems, translating business needs into product solutions, and balancing customer experience with sustainable business growth.
 
+## Featured Product
+
+### 🚀 CardRescue V2.0 — Intelligent Credit Card Retention Engine
+
+An independent fintech product designed to balance customer retention with sustainable bank profitability across India and UAE markets.
+
+**Product Highlights**
+- 40 synthetic customer profiles
+- Three functional product portals
+- Commercially driven retention recommendation engine
+- Configurable business policies and offer catalogue
+- Portfolio analytics and profitability assessment
+- 100% final regression test pass rate
+
+**Product Ownership:** End-to-end product development, PRD, UX design, commercial modelling, SQL database design, AI-assisted development, UAT and release management.
+
+**Technology:** HTML, CSS, JavaScript, SQL, JSON and GitHub Pages.
+
+[Explore Live Product](https://riyaarameshsharma-06.github.io/CardRescue/) | [Product Documentation](https://github.com/riyaarameshsharma-06/CardRescue) | [Official Release](https://github.com/riyaarameshsharma-06/CardRescue/releases/tag/v2.0.0)
+
+*Independent functional prototype using synthetic customer data.*
+
+
 ## Core Expertise
 
 - Product strategy, roadmap and lifecycle management
